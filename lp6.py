@@ -42,17 +42,17 @@ sortedCount=dict(sorted(count.items(), key= lambda i:i[1], reverse=True))  #you 
 
 #now obtaining top 10 words out of all words along with their frequency:
 #print("\n\n")
-for i, j in list(sortedCount.items())[:9]:   # this one is step slice (stride) so it will take 0,10,20,... elements [::10]
+for i, j in list(sortedCount.items())[:10]:   # this one is step slice (stride) so it will take 0,10,20,... elements [::10]
     print(f"{i} : {j}")
 
 #but if the word at postion 10 has lets say occurance of 'f' but there are other words too with the same occurance so we should be printing those too.
 
 
-if len(list(sortedCount.items()))>=10: #if the book is small and doesn't have more than 10 words then it will be out of bound.
-    lastWord_occurance=list(sortedCount.items())[9][1]  #it wont't be [10][1] as that will become 11th tuple and 2nd element inside it which isn't what we want
-    for i,j in sortedCount.items():
-        if j==lastWord_occurance:
-            print(f"{i} : {j}")
+# if len(list(sortedCount.items()))>=10: #if the book is small and doesn't have more than 10 words then it will be out of bound.
+#     lastWord_occurance=list(sortedCount.items())[9][1]  #it wont't be [10][1] as that will become 11th tuple and 2nd element inside it which isn't what we want
+#     for i,j in sortedCount.items():
+#         if j==lastWord_occurance:
+#             print(f"{i} : {j}")
 
 #but this was printing same word twice so we need to remove 10th word from first printing.
 

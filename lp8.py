@@ -13,7 +13,7 @@ for i in range (n):
     marks=float(input(f"Enter the marks for student {i+1} : ")) #keep appending multiple dictionaries in a list; each dictionary has 2 key,value pair one of name and other of marks
     students.append({"Name":name,"Marks":marks})
 
-print(students)
+#print(students)
 
 totalMarks=sum(i["Marks"] for i in students)
 avgMarks=totalMarks/len(students)
